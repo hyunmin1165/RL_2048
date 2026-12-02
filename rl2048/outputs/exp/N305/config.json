@@ -1,0 +1,10 @@
+{
+  "algorithm": "ntuple_td_afterstate",
+  "network": "ntuple_17x4",
+  "encoding": "bitboard_exponents",
+  "reward": "score",
+  "alpha": 0.01,
+  "games": 20000,
+  "seed": 43,
+  "init": "../../rl2048/outputs/exp/N301/weights_final.npy"
+}

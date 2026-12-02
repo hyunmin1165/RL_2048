@@ -1,0 +1,35 @@
+{
+  "checkpoint": null,
+  "baseline": null,
+  "episodes": 100,
+  "environment_seed_start": 2026,
+  "max_steps": 20000,
+  "policy": "greedy afterstate with CEM-tuned linear heuristic (mean weights)",
+  "metric_denominator": "completed natural-terminal episodes only",
+  "training_config": {
+    "algorithm": "cem_linear_heuristic",
+    "network": "linear_6_features",
+    "encoding": "handcrafted",
+    "reward": "score",
+    "features": [
+      "score_gain",
+      "empty",
+      "merges",
+      "non_monotonicity",
+      "sum_pow3",
+      "max_in_corner"
+    ],
+    "weights": [
+      3.2161148098351275,
+      2.390085420376194,
+      2.2650207466478816,
+      -4.307636726793249,
+      -0.2973763388454439,
+      1.0327156438228458
+    ],
+    "gens": 30,
+    "pop": 50,
+    "elite": 10,
+    "games_per_candidate": 10
+  }
+}

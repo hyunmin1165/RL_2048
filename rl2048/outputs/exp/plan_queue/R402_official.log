@@ -1,0 +1,14 @@
+2026-11-28 09:09:10 start (pid 1186)
+2026-11-28 09:09:10 internal greedy 10k start
+{"mean": 214735.9368, "std": 95911.2105716706, "r2048": 0.9879, "r4096": 0.9702, "r8192": 0.8692, "r16384": 0.4605, "r32768": 0.0, "mean_steps": 8421.419, "games": 10000, "depth": 0, "thr": 0.0, "seconds": 93.56304799999634, "spawn_model": ""}
+2026-11-28 09:10:46 internal greedy 10k end rc=0
+2026-11-28 09:10:46 official greedy start
+nt6_R402g15M: mean=229797.4 std=91237.0 512=100% 1024=100% 2048=100% best_tile=16384 -> C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\R402g15M_eval
+2026-11-28 09:11:08 official greedy end rc=0
+2026-11-28 09:11:08 official depth 1 start
+nt6_R402g15MS1L: mean=290157.3 std=82424.4 512=100% 1024=100% 2048=100% best_tile=16384 -> C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\R402g15MS1L_eval
+2026-11-28 09:11:39 official depth 1 end rc=0
+2026-11-28 09:11:39 official depth 2 start
+nt6_R402g15MS2L: mean=332357.6 std=67481.6 512=100% 1024=100% 2048=100% best_tile=16384 -> C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\R402g15MS2L_eval
+2026-11-28 09:15:16 official depth 2 end rc=0
+2026-11-28 09:15:16 finished

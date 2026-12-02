@@ -1,0 +1,16 @@
+{
+  "checkpoint": null,
+  "baseline": null,
+  "episodes": 100,
+  "environment_seed_start": 2026,
+  "max_steps": 20000,
+  "policy": "fixed priority left>down>up>right; first legal action",
+  "metric_denominator": "completed natural-terminal episodes only",
+  "training_config": {
+    "algorithm": "fixed_priority",
+    "network": "",
+    "encoding": "",
+    "reward": "",
+    "order": "left>down>up>right"
+  }
+}

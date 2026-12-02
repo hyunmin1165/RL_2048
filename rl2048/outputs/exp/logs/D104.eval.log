@@ -1,0 +1,17 @@
+Evaluation 10/100 | score 1552 | max tile 128
+Evaluation 20/100 | score 2220 | max tile 128
+Evaluation 30/100 | score 1236 | max tile 128
+Evaluation 40/100 | score 1552 | max tile 128
+Evaluation 50/100 | score 2816 | max tile 256
+Evaluation 60/100 | score 3064 | max tile 256
+Evaluation 70/100 | score 4680 | max tile 512
+Evaluation 80/100 | score 2660 | max tile 256
+Evaluation 90/100 | score 2716 | max tile 256
+Evaluation 100/100 | score 1492 | max tile 128
+
+Model: dqn_cnn; completed 100/100
+Mean score: 2134.0; sample std: 969.6989015132273
+>=512: 3.0%
+>=1024: 0.0%
+>=2048: 0.0%
+Results: outputs\exp\D104_eval

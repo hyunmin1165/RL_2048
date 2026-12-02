@@ -1,0 +1,7 @@
+[X830] planner data: 283159 samples from 223 games (planner mean score 23794) in 618s
+[X830] epoch 1: loss 1.230 train_acc 0.331 val_acc 0.357 t=673s
+[X830] epoch 2: loss 1.206 train_acc 0.371 val_acc 0.371 t=725s
+[X830] epoch 3: loss 1.192 train_acc 0.389 val_acc 0.384 t=777s
+[X830] epoch 4: loss 1.178 train_acc 0.407 val_acc 0.386 t=829s
+[X830] epoch 5: loss 1.160 train_acc 0.427 val_acc 0.388 t=882s
+bc_X830: mean=4366.6 std=1763.1 512=38% 1024=1% 2048=0% best_tile=1024 -> C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\X830_eval

@@ -1,0 +1,37 @@
+2026-11-27 16:16:45 taste runs started (pid 121)
+2026-11-27 16:16:45 start pool: generating 10,000 boards
+2026-11-27 16:17:03 start pool done rc=0 ("reach_rate": 0.4291108822519739)
+2026-11-27 16:17:03 R402t start (auxiliary patterns, 30 min)
+2026-11-27 16:47:09 R402t end rc=0 ([R402t] done: 516800 games, 4229718488 steps, 1801s)
+2026-11-27 16:47:09 R403t start (25% restarts from 16384 boards, 30 min)
+2026-11-27 17:17:14 R403t end rc=0 ([R403t] done: 833100 games, 6178498047 steps, 1801s)
+2026-11-27 17:17:14 evaluations start (12 jobs)
+rc=1 ../../rl2048/outputs/exp/plan_eval/taste/R402t_greedy10k.json
+rc=1 ../../rl2048/outputs/exp/plan_eval/taste/R402t_d1_s0.json
+rc=1 ../../rl2048/outputs/exp/plan_eval/taste/R402t_d1_s1.json
+rc=1 ../../rl2048/outputs/exp/plan_eval/taste/R402t_d1_s2.json
+rc=1 ../../rl2048/outputs/exp/plan_eval/taste/R402t_d1_s3.json
+rc=1 ../../rl2048/outputs/exp/plan_eval/taste/R402t_d1_s4.json
+rc=1 ../../rl2048/outputs/exp/plan_eval/taste/R403t_greedy10k.json
+rc=1 ../../rl2048/outputs/exp/plan_eval/taste/R403t_d1_s0.json
+rc=1 ../../rl2048/outputs/exp/plan_eval/taste/R403t_d1_s1.json
+rc=1 ../../rl2048/outputs/exp/plan_eval/taste/R403t_d1_s2.json
+rc=1 ../../rl2048/outputs/exp/plan_eval/taste/R403t_d1_s3.json
+rc=1 ../../rl2048/outputs/exp/plan_eval/taste/R403t_d1_s4.json
+2026-11-27 17:17:14 evaluations end
+2026-11-27 17:17:14 summary written to ../../rl2048/outputs/exp/plan_eval/taste_summary.md
+2026-11-27 17:17:14 taste runs finished
+2026-11-27 17:46:23 evaluations RERUN after fixing queue_evals.py (cmd.exe could not run ../../ paths; all 12 jobs had failed in 0 s)
+rc=0 ../../rl2048/outputs/exp/plan_eval/taste/R402t_greedy10k.json
+rc=0 ../../rl2048/outputs/exp/plan_eval/taste/R402t_d1_s0.json
+rc=0 ../../rl2048/outputs/exp/plan_eval/taste/R402t_d1_s1.json
+rc=0 ../../rl2048/outputs/exp/plan_eval/taste/R402t_d1_s2.json
+rc=0 ../../rl2048/outputs/exp/plan_eval/taste/R402t_d1_s3.json
+rc=0 ../../rl2048/outputs/exp/plan_eval/taste/R402t_d1_s4.json
+rc=0 ../../rl2048/outputs/exp/plan_eval/taste/R403t_greedy10k.json
+rc=0 ../../rl2048/outputs/exp/plan_eval/taste/R403t_d1_s0.json
+rc=0 ../../rl2048/outputs/exp/plan_eval/taste/R403t_d1_s1.json
+rc=0 ../../rl2048/outputs/exp/plan_eval/taste/R403t_d1_s2.json
+rc=0 ../../rl2048/outputs/exp/plan_eval/taste/R403t_d1_s3.json
+rc=0 ../../rl2048/outputs/exp/plan_eval/taste/R403t_d1_s4.json
+2026-11-27 17:59:50 evaluations rerun end (807s)

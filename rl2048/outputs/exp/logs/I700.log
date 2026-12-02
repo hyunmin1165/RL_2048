@@ -1,0 +1,7 @@
+[I700] data: 519352 samples from 300 teacher games (teacher mean score 34214) in 20s
+[I700] epoch 1: loss 0.778 train_acc 0.625 val_acc 0.633 t=43s
+[I700] epoch 2: loss 0.711 train_acc 0.664 val_acc 0.664 t=63s
+[I700] epoch 3: loss 0.669 train_acc 0.688 val_acc 0.689 t=78s
+[I700] epoch 4: loss 0.636 train_acc 0.708 val_acc 0.702 t=94s
+[I700] epoch 5: loss 0.610 train_acc 0.722 val_acc 0.700 t=111s
+bc_I700: mean=10530.7 std=7374.1 512=74% 1024=43% 2048=13% best_tile=2048 -> C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\I700_eval

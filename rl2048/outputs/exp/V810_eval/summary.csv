@@ -1,0 +1,2 @@
+﻿model,episodes_requested,episodes_completed,episodes_truncated,evaluation_complete,mean_score,score_std,std_ddof,reached_512,rate_512,reached_1024,rate_1024,reached_2048,rate_2048
+deepas_V810,100,100,0,True,11026.88,5928.20556303303,1,88,0.88,48,0.48,8,0.08

@@ -1,0 +1,6 @@
+2026-11-27 18:07:01 start (pid 1786)
+2026-11-27 18:07:01 depth 2 start
+nt6_R401g2MS2L: mean=306055.2 std=85817.8 512=100% 1024=100% 2048=100% best_tile=32768 -> C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\R401g2MS2L_eval
+2026-11-27 18:09:05 depth 2 end rc=0
+2026-11-27 18:09:05 depth 3 start (prob pruning 0.001, active from the 3rd chance layer)
+2026-11-27 18:11:47 depth 3 end: STOPPED manually (user: give up depth 3, too slow to be useful); no result

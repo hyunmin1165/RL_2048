@@ -1,0 +1,3 @@
+﻿episode,environment_seed,score,max_tile,steps,terminated,truncated
+1,2026,60508,4096,2826,True,False
+2,2027,60236,4096,2798,True,False

@@ -1,0 +1,17 @@
+{
+  "checkpoint": null,
+  "baseline": null,
+  "episodes": 100,
+  "environment_seed_start": 2026,
+  "max_steps": 20000,
+  "policy": "expectimax with 1 chance layer(s) over learned afterstate V",
+  "metric_denominator": "completed natural-terminal episodes only",
+  "training_config": {
+    "algorithm": "ntuple_td_afterstate+expectimax",
+    "network": "ntuple_17x4",
+    "encoding": "bitboard_exponents",
+    "reward": "score",
+    "weights": "../../rl2048/outputs/exp/N304/weights_final.npy",
+    "search_depth": 1
+  }
+}

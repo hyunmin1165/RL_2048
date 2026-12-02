@@ -1,0 +1,17 @@
+[I701] data: 519352 samples from 300 teacher games (teacher mean score 34214) in 19s
+[I701] epoch 1: loss 0.778 train_acc 0.625 val_acc 0.633 t=37s
+[I701] epoch 2: loss 0.711 train_acc 0.664 val_acc 0.664 t=55s
+[I701] epoch 3: loss 0.669 train_acc 0.688 val_acc 0.689 t=73s
+[I701] epoch 4: loss 0.636 train_acc 0.708 val_acc 0.702 t=90s
+[I701] epoch 5: loss 0.610 train_acc 0.722 val_acc 0.700 t=106s
+[I701] epoch 6: loss 0.591 train_acc 0.733 val_acc 0.718 t=121s
+[I701] epoch 7: loss 0.571 train_acc 0.743 val_acc 0.724 t=135s
+[I701] epoch 8: loss 0.558 train_acc 0.749 val_acc 0.729 t=150s
+[I701] epoch 9: loss 0.543 train_acc 0.758 val_acc 0.739 t=165s
+[I701] epoch 10: loss 0.531 train_acc 0.764 val_acc 0.743 t=180s
+[I701] epoch 11: loss 0.519 train_acc 0.769 val_acc 0.746 t=195s
+[I701] epoch 12: loss 0.510 train_acc 0.774 val_acc 0.745 t=210s
+[I701] epoch 13: loss 0.501 train_acc 0.778 val_acc 0.744 t=224s
+[I701] epoch 14: loss 0.492 train_acc 0.784 val_acc 0.754 t=240s
+[I701] epoch 15: loss 0.482 train_acc 0.789 val_acc 0.754 t=257s
+bc_I701: mean=15058.0 std=7437.8 512=91% 1024=72% 2048=19% best_tile=2048 -> C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\I701_eval

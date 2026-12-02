@@ -1,0 +1,2 @@
+﻿model,episodes_requested,episodes_completed,episodes_truncated,evaluation_complete,mean_score,score_std,std_ddof,reached_512,rate_512,reached_1024,rate_1024,reached_2048,rate_2048
+mc_K30_L40,2,2,0,True,9148.0,4146.4741648779145,1,2,1.0,1,0.5,0,0.0

@@ -1,0 +1,19 @@
+{
+  "checkpoint": null,
+  "baseline": null,
+  "episodes": 100,
+  "environment_seed_start": 2026,
+  "max_steps": 20000,
+  "policy": "greedy afterstate argmax r + V(afterstate) over env legal actions",
+  "metric_denominator": "completed natural-terminal episodes only",
+  "training_config": {
+    "algorithm": "ntuple_td_afterstate",
+    "network": "ntuple_17x4",
+    "encoding": "bitboard_exponents",
+    "reward": "score",
+    "alpha": 0.025,
+    "games": 20000,
+    "seed": 42,
+    "init": null
+  }
+}

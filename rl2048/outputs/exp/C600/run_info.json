@@ -1,0 +1,8 @@
+{
+  "algorithm": "cem_linear_heuristic",
+  "network": "linear_6_features",
+  "environment_steps": null,
+  "completed_episodes": 15000,
+  "truncated_episodes": 0,
+  "seconds": 125.30221280000114
+}

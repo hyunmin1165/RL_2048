@@ -1,0 +1,32 @@
+{
+  "algorithm": "ntuple6_afterstate_td",
+  "network": "4x6tuple_sym8",
+  "encoding": "bitboard",
+  "reward": "score",
+  "selftest": false,
+  "games": 1000,
+  "minutes": 0,
+  "alpha": 0.001,
+  "alpha_schedule": "",
+  "mode": "backward",
+  "tc": true,
+  "init_value": 0.0,
+  "init": "../../rl2048/outputs/exp/T920/weights_g1000.npy",
+  "init_tc": "../../rl2048/outputs/exp/T920/ckpt_g1000",
+  "seed": 6,
+  "log_every": 500,
+  "save_at": "",
+  "eval_games": 0,
+  "stages": 2,
+  "stage_exp": 14,
+  "threads": 6,
+  "chunk": 100,
+  "no_save_weights": true,
+  "checkpoint_tc": false,
+  "alpha_schedule_parsed": [
+    [
+      0,
+      0.001
+    ]
+  ]
+}

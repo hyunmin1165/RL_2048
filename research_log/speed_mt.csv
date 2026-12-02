@@ -1,0 +1,25 @@
+id,threads,seconds,games,steady_steps_per_s,steady_games_per_s,speedup_vs_1thread,start_weights,config,note
+T900,1,91.8,12500,1033828,136.7,1.0,R300 final + tc_E/tc_A,"TC alpha 0.0025, backward, 90 s, no weight save",
+T901,2,90.8,20000,1674609,220.5,1.62,R300 final + tc_E/tc_A,"TC alpha 0.0025, backward, 90 s, no weight save",
+T902,4,91.2,29600,2352732,311.3,2.28,R300 final + tc_E/tc_A,"TC alpha 0.0025, backward, 90 s, no weight save",
+T906,4,90.6,32400,2645820,349.4,2.56,R300 final + tc_E/tc_A,"TC alpha 0.0025, backward, 90 s, no weight save",repeat
+T903,6,90.9,50800,4283196,565.2,4.14,R300 final + tc_E/tc_A,"TC alpha 0.0025, backward, 90 s, no weight save",
+T907,6,90.9,50800,4484533,590.0,4.34,R300 final + tc_E/tc_A,"TC alpha 0.0025, backward, 90 s, no weight save",repeat
+T904,8,90.7,64400,5423702,713.9,5.25,R300 final + tc_E/tc_A,"TC alpha 0.0025, backward, 90 s, no weight save",
+T905,12,91.2,73400,6191753,815.6,5.99,R300 final + tc_E/tc_A,"TC alpha 0.0025, backward, 90 s, no weight save",
+T908,6,91.0,40000,3326256,439.3,3.22,R300 final + tc_E/tc_A,"TC alpha 0.0025, backward, 90 s, no weight save","affinity default, Normal priority"
+T912,6,90.9,56900,4734792,623.6,4.58,R300 final + tc_E/tc_A,"TC alpha 0.0025, backward, 90 s, no weight save","affinity 0x555 (1 logical CPU per core), Normal"
+T913,6,90.5,57200,4751789,627.8,4.6,R300 final + tc_E/tc_A,"TC alpha 0.0025, backward, 90 s, no weight save","affinity 0x555, Normal (repeat)"
+T914,6,90.6,60500,5104344,672.3,4.94,R300 final + tc_E/tc_A,"TC alpha 0.0025, backward, 90 s, no weight save","affinity 0x555, High priority"
+T915,6,91.1,46600,3781856,499.3,3.66,R300 final + tc_E/tc_A,"TC alpha 0.0025, backward, 90 s, no weight save","affinity 0x555, High (repeat)"
+T916,6,90.9,44600,3834133,507.2,3.71,R300 final + tc_E/tc_A,"TC alpha 0.0025, backward, 90 s, no weight save","affinity default, High priority"
+T917-seg0,6,30,,3519815,,3.4,R300 final + tc_E/tc_A,"TC alpha 0.0025, backward, ONE process, affinity toggled every 30 s",default_0xFFF
+T917-seg1,6,30,,3582571,,3.47,R300 final + tc_E/tc_A,"TC alpha 0.0025, backward, ONE process, affinity toggled every 30 s",pinned_0x555
+T917-seg2,6,30,,4453002,,4.31,R300 final + tc_E/tc_A,"TC alpha 0.0025, backward, ONE process, affinity toggled every 30 s",default_0xFFF
+T917-seg3,6,30,,4390384,,4.25,R300 final + tc_E/tc_A,"TC alpha 0.0025, backward, ONE process, affinity toggled every 30 s",pinned_0x555
+T917-seg4,6,30,,3978028,,3.85,R300 final + tc_E/tc_A,"TC alpha 0.0025, backward, ONE process, affinity toggled every 30 s",default_0xFFF
+T917-seg5,6,30,,3338900,,3.23,R300 final + tc_E/tc_A,"TC alpha 0.0025, backward, ONE process, affinity toggled every 30 s",pinned_0x555
+T917-seg6,6,30,,3284576,,3.18,R300 final + tc_E/tc_A,"TC alpha 0.0025, backward, ONE process, affinity toggled every 30 s",default_0xFFF
+T917-seg7,6,30,,3895273,,3.77,R300 final + tc_E/tc_A,"TC alpha 0.0025, backward, ONE process, affinity toggled every 30 s",pinned_0x555
+T917-seg8,6,30,,3587180,,3.47,R300 final + tc_E/tc_A,"TC alpha 0.0025, backward, ONE process, affinity toggled every 30 s",default_0xFFF
+T917-seg9,6,30,,3703093,,3.58,R300 final + tc_E/tc_A,"TC alpha 0.0025, backward, ONE process, affinity toggled every 30 s",pinned_0x555

@@ -1,0 +1,24 @@
+{
+  "checkpoint": null,
+  "baseline": null,
+  "episodes": 100,
+  "environment_seed_start": 2026,
+  "max_steps": 20000,
+  "policy": "greedy afterstate argmax r + V_nn(afterstate)",
+  "metric_denominator": "completed natural-terminal episodes only",
+  "training_config": {
+    "algorithm": "deep_afterstate_td0",
+    "network": "mlp_onehot256_h256x2",
+    "encoding": "onehot_16x16",
+    "reward": "score/1000",
+    "minutes": 15.0,
+    "envs": 32,
+    "batch": 256,
+    "lr": 0.0003,
+    "capacity": 200000,
+    "warmup": 5000,
+    "sync": 1000,
+    "threads": 2,
+    "seed": 0
+  }
+}

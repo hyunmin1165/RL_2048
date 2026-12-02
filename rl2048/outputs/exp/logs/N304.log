@@ -1,0 +1,23 @@
+[N304] initialized weights from ../../rl2048/outputs/exp/N301/weights_final.npy
+[N304] games 1000 steps 1624557 t=42s mean(last 1000)=31474 1024=96% 2048=82% max=4096
+[N304] games 2000 steps 3262893 t=86s mean(last 1000)=31741 1024=97% 2048=81% max=4096
+[N304] games 3000 steps 4916062 t=130s mean(last 1000)=32081 1024=98% 2048=83% max=4096
+[N304] games 4000 steps 6585674 t=174s mean(last 1000)=32477 1024=97% 2048=85% max=4096
+[N304] games 5000 steps 8246618 t=216s mean(last 1000)=32254 1024=98% 2048=83% max=4096
+[N304] games 6000 steps 9902319 t=262s mean(last 1000)=32203 1024=97% 2048=82% max=4096
+[N304] games 7000 steps 11609697 t=311s mean(last 1000)=33447 1024=97% 2048=86% max=8192
+[N304] games 8000 steps 13317737 t=360s mean(last 1000)=33391 1024=98% 2048=84% max=8192
+[N304] games 9000 steps 15007774 t=400s mean(last 1000)=33020 1024=98% 2048=84% max=4096
+[N304] games 10000 steps 16707250 t=435s mean(last 1000)=33225 1024=97% 2048=84% max=4096
+[N304] games 11000 steps 18410850 t=470s mean(last 1000)=33364 1024=98% 2048=85% max=4096
+[N304] games 12000 steps 20100008 t=504s mean(last 1000)=33092 1024=97% 2048=85% max=4096
+[N304] games 13000 steps 21800491 t=540s mean(last 1000)=33331 1024=97% 2048=86% max=4096
+[N304] games 14000 steps 23524866 t=585s mean(last 1000)=33827 1024=98% 2048=86% max=4096
+[N304] games 15000 steps 25230570 t=634s mean(last 1000)=33411 1024=98% 2048=86% max=4096
+[N304] games 16000 steps 26914311 t=674s mean(last 1000)=32914 1024=98% 2048=86% max=4096
+[N304] games 17000 steps 28629594 t=706s mean(last 1000)=33686 1024=98% 2048=87% max=4096
+[N304] games 18000 steps 30333233 t=739s mean(last 1000)=33367 1024=98% 2048=86% max=4096
+[N304] games 19000 steps 32043896 t=771s mean(last 1000)=33536 1024=98% 2048=86% max=4096
+[N304] games 20000 steps 33751361 t=803s mean(last 1000)=33458 1024=98% 2048=86% max=4096
+[N304] done: 20000 games, 33751361 steps, 803s (42024 steps/s)
+ntuple_N304: mean=32884.0 std=12264.9 512=99% 1024=94% 2048=83% best_tile=4096 -> C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\N304_eval

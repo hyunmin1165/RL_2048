@@ -1,0 +1,47 @@
+{
+  "checkpoint": null,
+  "baseline": null,
+  "episodes": 100,
+  "environment_seed_start": 2026,
+  "max_steps": 50000,
+  "policy": "expectimax with 1 chance layer(s), prob threshold 0.0, over learned V; tile-spawn probabilities LEARNED from experience (../../rl2048/outputs/exp/spawn_model/model_1000.json) (model-based RL + planning)",
+  "metric_denominator": "completed natural-terminal episodes only",
+  "training_config": {
+    "algorithm": "ntuple6_afterstate_td+expectimax1_learnedspawn",
+    "network": "4x6tuple+aux7(4line x2, 2x2 x3, 3line x2)_sym8",
+    "encoding": "bitboard",
+    "reward": "score",
+    "selftest": false,
+    "games": 5000000,
+    "minutes": 480.0,
+    "alpha": 0.001,
+    "alpha_schedule": "",
+    "mode": "backward",
+    "tc": true,
+    "init_value": 0.0,
+    "init": "../../rl2048/outputs/exp/R401/weights_g2000000.npy",
+    "init_tc": "../../rl2048/outputs/exp/R401/ckpt_g2000000",
+    "seed": 12,
+    "log_every": 20000,
+    "save_at": "500000,1000000,1500000,2000000,2500000,3000000,3500000,4000000,4500000,5000000",
+    "eval_games": 0,
+    "stages": 2,
+    "stage_exp": 14,
+    "threads": 6,
+    "chunk": 100,
+    "no_save_weights": false,
+    "start_pool": "",
+    "start_frac": 0.0,
+    "checkpoint_tc": true,
+    "alpha_schedule_parsed": [
+      [
+        0,
+        0.001
+      ]
+    ],
+    "weights": "../../rl2048/outputs/exp/R402/weights_g1500000.npz",
+    "search_depth": 1,
+    "search_prob_threshold": 0.0,
+    "spawn_model": "../../rl2048/outputs/exp/spawn_model/model_1000.json"
+  }
+}

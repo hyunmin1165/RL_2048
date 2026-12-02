@@ -1,0 +1,10 @@
+2026-11-27 21:38:43 runner started (pid 1257)
+2026-11-27 21:38:43 training start: 5,000,000 games
+2026-11-28 03:56:12 training end rc=0 ([R402] done: 5000000 games, 41689328718 steps, 22644s)
+2026-11-28 03:56:13 selection evaluations start (85 jobs)
+2026-11-28 05:06:23 selection evaluations end (85 ok, 0 failed)
+best checkpoint: g1500000 (selection mean 305038 over 5000 games); 40 confirmation jobs
+2026-11-28 05:06:23 confirmation evaluations start (40 jobs)
+2026-11-28 05:39:03 confirmation evaluations end (40 ok)
+2026-11-28 05:39:03 summary written to ../../rl2048/outputs/exp/plan_eval/R402_summary.md
+2026-11-28 05:39:03 runner finished

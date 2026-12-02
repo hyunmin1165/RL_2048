@@ -1,0 +1,18 @@
+{
+  "algorithm": "ppo",
+  "network": "mlp_onehot256_h256_shared",
+  "encoding": "onehot_16x16",
+  "reward": "score/100",
+  "minutes": 15.0,
+  "envs": 32,
+  "steps": 128,
+  "epochs": 4,
+  "minibatch": 512,
+  "lr": 0.0003,
+  "gamma": 0.99,
+  "lam": 0.95,
+  "clip": 0.2,
+  "ent": 0.01,
+  "threads": 2,
+  "seed": 0
+}

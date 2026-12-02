@@ -1,0 +1,21 @@
+{
+  "algorithm": "ntuple6_afterstate_td",
+  "network": "4x6tuple_sym8",
+  "environment_steps": 275667443,
+  "completed_episodes": 100000,
+  "truncated_episodes": 0,
+  "seconds": 332.85866890000034,
+  "steps_per_second": 828181.6541266585,
+  "internal_eval_greedy": {
+    "mean": 73903.828,
+    "std": 39176.740234401965,
+    "r2048": 0.915,
+    "r4096": 0.723,
+    "r8192": 0.229,
+    "r16384": 0.002,
+    "r32768": 0.0,
+    "mean_steps": 3315.325,
+    "games": 1000,
+    "depth": 0
+  }
+}

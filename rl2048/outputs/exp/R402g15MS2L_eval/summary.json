@@ -1,0 +1,16 @@
+{
+  "model": "nt6_R402g15MS2L",
+  "episodes_requested": 100,
+  "episodes_completed": 100,
+  "episodes_truncated": 0,
+  "evaluation_complete": true,
+  "mean_score": 332357.6,
+  "score_std": 67481.59582576511,
+  "std_ddof": 1,
+  "reached_512": 100,
+  "rate_512": 1.0,
+  "reached_1024": 100,
+  "rate_1024": 1.0,
+  "reached_2048": 100,
+  "rate_2048": 1.0
+}

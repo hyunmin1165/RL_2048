@@ -1,0 +1,24 @@
+2026-11-28 09:26:37 start ../../rl2048/outputs/exp/plan_eval/R402d2/r402g15M_d2_s0.json
+2026-11-28 09:26:37 start ../../rl2048/outputs/exp/plan_eval/R402d2/r402g15M_d2_s1.json
+2026-11-28 09:26:37 start ../../rl2048/outputs/exp/plan_eval/R402d2/r402g15M_d2_s2.json
+2026-11-28 09:26:37 start ../../rl2048/outputs/exp/plan_eval/R402d2/r402g15M_d2_s4.json
+2026-11-28 09:26:37 start ../../rl2048/outputs/exp/plan_eval/R402d2/r402g15M_d2_s3.json
+2026-11-28 09:26:37 start ../../rl2048/outputs/exp/plan_eval/R402d2/r402g15M_d2_s5.json
+2026-11-28 10:46:10 end   ../../rl2048/outputs/exp/plan_eval/R402d2/r402g15M_d2_s3.json rc=0 4774s
+2026-11-28 10:46:10 start ../../rl2048/outputs/exp/plan_eval/R402d2/r401g2M_d2_s0.json
+2026-11-28 10:48:07 end   ../../rl2048/outputs/exp/plan_eval/R402d2/r402g15M_d2_s5.json rc=0 4891s
+2026-11-28 10:48:07 start ../../rl2048/outputs/exp/plan_eval/R402d2/r401g2M_d2_s1.json
+2026-11-28 10:49:08 end   ../../rl2048/outputs/exp/plan_eval/R402d2/r402g15M_d2_s4.json rc=0 4951s
+2026-11-28 10:49:08 start ../../rl2048/outputs/exp/plan_eval/R402d2/r401g2M_d2_s2.json
+2026-11-28 10:49:56 end   ../../rl2048/outputs/exp/plan_eval/R402d2/r402g15M_d2_s0.json rc=0 4999s
+2026-11-28 10:49:56 start ../../rl2048/outputs/exp/plan_eval/R402d2/r401g2M_d2_s3.json
+2026-11-28 10:51:17 end   ../../rl2048/outputs/exp/plan_eval/R402d2/r402g15M_d2_s2.json rc=0 5080s
+2026-11-28 10:51:17 start ../../rl2048/outputs/exp/plan_eval/R402d2/r401g2M_d2_s4.json
+2026-11-28 11:05:40 end   ../../rl2048/outputs/exp/plan_eval/R402d2/r402g15M_d2_s1.json rc=0 5943s
+2026-11-28 11:05:40 start ../../rl2048/outputs/exp/plan_eval/R402d2/r401g2M_d2_s5.json
+2026-11-28 11:25:18 end   ../../rl2048/outputs/exp/plan_eval/R402d2/r401g2M_d2_s0.json rc=0 2348s
+2026-11-28 11:27:06 end   ../../rl2048/outputs/exp/plan_eval/R402d2/r401g2M_d2_s1.json rc=0 2339s
+2026-11-28 11:27:37 end   ../../rl2048/outputs/exp/plan_eval/R402d2/r401g2M_d2_s3.json rc=0 2261s
+2026-11-28 11:28:09 end   ../../rl2048/outputs/exp/plan_eval/R402d2/r401g2M_d2_s2.json rc=0 2342s
+2026-11-28 11:29:45 end   ../../rl2048/outputs/exp/plan_eval/R402d2/r401g2M_d2_s4.json rc=0 2308s
+2026-11-28 11:44:22 end   ../../rl2048/outputs/exp/plan_eval/R402d2/r401g2M_d2_s5.json rc=0 2323s

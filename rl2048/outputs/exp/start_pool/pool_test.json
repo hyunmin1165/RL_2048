@@ -1,0 +1,12 @@
+{
+  "boards": 120,
+  "games_played": 278,
+  "reach_rate": 0.4316546762589928,
+  "target_tile": 16384,
+  "score_mean": 210476.56666666668,
+  "score_min": 209812,
+  "score_max": 242688,
+  "weights": "../../rl2048/outputs/exp/R401/weights_g2000000.npy",
+  "seed_start": 60000000,
+  "seconds": 5.0067541000003075
+}

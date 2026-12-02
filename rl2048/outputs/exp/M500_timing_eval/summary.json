@@ -1,0 +1,16 @@
+{
+  "model": "mc_K30_L40",
+  "episodes_requested": 2,
+  "episodes_completed": 2,
+  "episodes_truncated": 0,
+  "evaluation_complete": true,
+  "mean_score": 9148.0,
+  "score_std": 4146.4741648779145,
+  "std_ddof": 1,
+  "reached_512": 2,
+  "rate_512": 1.0,
+  "reached_1024": 1,
+  "rate_1024": 0.5,
+  "reached_2048": 0,
+  "rate_2048": 0.0
+}

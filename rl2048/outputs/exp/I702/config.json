@@ -1,0 +1,11 @@
+{
+  "algorithm": "behaviour_cloning",
+  "network": "cnn_depth128_hidden512",
+  "encoding": "one_hot",
+  "reward": "none (supervised)",
+  "teacher": "C:\\codex_workspace\\univ\\RL\\project\\rl2048\\outputs\\exp\\N304\\weights_final.npy",
+  "teacher_games": 300,
+  "samples": 519352,
+  "teacher_mean_score": 34213.973333333335,
+  "epochs": 5
+}

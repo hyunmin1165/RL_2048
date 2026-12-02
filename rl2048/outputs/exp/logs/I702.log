@@ -1,0 +1,7 @@
+[I702] data: 519352 samples from 300 teacher games (teacher mean score 34214) in 19s
+[I702] epoch 1: loss 0.713 train_acc 0.661 val_acc 0.696 t=133s
+[I702] epoch 2: loss 0.592 train_acc 0.731 val_acc 0.733 t=238s
+[I702] epoch 3: loss 0.520 train_acc 0.769 val_acc 0.758 t=341s
+[I702] epoch 4: loss 0.469 train_acc 0.795 val_acc 0.777 t=441s
+[I702] epoch 5: loss 0.427 train_acc 0.816 val_acc 0.783 t=537s
+bc_I702: mean=19596.1 std=9505.4 512=96% 1024=85% 2048=41% best_tile=2048 -> C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\I702_eval

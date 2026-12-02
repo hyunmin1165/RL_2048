@@ -1,0 +1,16 @@
+{
+  "model": "nt6_R101",
+  "episodes_requested": 100,
+  "episodes_completed": 100,
+  "episodes_truncated": 0,
+  "evaluation_complete": true,
+  "mean_score": 69025.32,
+  "score_std": 38254.74643208911,
+  "std_ddof": 1,
+  "reached_512": 100,
+  "rate_512": 1.0,
+  "reached_1024": 96,
+  "rate_1024": 0.96,
+  "reached_2048": 89,
+  "rate_2048": 0.89
+}

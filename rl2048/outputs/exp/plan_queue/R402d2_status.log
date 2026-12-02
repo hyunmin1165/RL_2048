@@ -1,0 +1,5 @@
+2026-11-28 09:26:36 runner started (pid 1592)
+2026-11-28 09:26:36 evaluations start (12 jobs, 6 at a time)
+2026-11-28 11:44:22 evaluations end (12 ok, 0 failed)
+2026-11-28 11:44:22 summary written to ../../rl2048/outputs/exp/plan_eval/R402d2_summary.md
+2026-11-28 11:44:22 runner finished

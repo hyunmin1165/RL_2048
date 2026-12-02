@@ -1,0 +1,37 @@
+{
+  "checkpoint": null,
+  "baseline": null,
+  "episodes": 100,
+  "environment_seed_start": 2026,
+  "max_steps": 50000,
+  "policy": "expectimax with 2 chance layer(s), prob threshold 0.001, over learned V (RL + planning)",
+  "metric_denominator": "completed natural-terminal episodes only",
+  "training_config": {
+    "algorithm": "ntuple6_afterstate_td+expectimax2",
+    "network": "4x6tuple_sym8",
+    "encoding": "bitboard",
+    "reward": "score",
+    "selftest": false,
+    "games": 1000000,
+    "minutes": 180.0,
+    "alpha": 0.01,
+    "alpha_schedule": "",
+    "mode": "backward",
+    "tc": true,
+    "init_value": 0.0,
+    "init": "",
+    "seed": 1,
+    "log_every": 5000,
+    "save_at": "250000,500000,750000",
+    "eval_games": 1000,
+    "alpha_schedule_parsed": [
+      [
+        0,
+        0.01
+      ]
+    ],
+    "weights": "../../rl2048/outputs/exp/R202/weights_final.npy",
+    "search_depth": 2,
+    "search_prob_threshold": 0.001
+  }
+}

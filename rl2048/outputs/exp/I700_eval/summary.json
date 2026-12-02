@@ -1,0 +1,16 @@
+{
+  "model": "bc_I700",
+  "episodes_requested": 100,
+  "episodes_completed": 100,
+  "episodes_truncated": 0,
+  "evaluation_complete": true,
+  "mean_score": 10530.68,
+  "score_std": 7374.064406849431,
+  "std_ddof": 1,
+  "reached_512": 74,
+  "rate_512": 0.74,
+  "reached_1024": 43,
+  "rate_1024": 0.43,
+  "reached_2048": 13,
+  "rate_2048": 0.13
+}

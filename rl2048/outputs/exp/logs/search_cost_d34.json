@@ -1,0 +1,38 @@
+[
+  {
+    "depth": 3,
+    "thr": 0.0001,
+    "positions": 142,
+    "leaves_mean": 231797.8309859155,
+    "leaves_median": 132497.0,
+    "leaves_max": 3296548,
+    "inner_nodes_mean": 237014.67605633804,
+    "ms_per_move_mean": 22.342746479026435,
+    "ms_per_move_max": 233.6280000017723,
+    "ns_per_leaf": 96.38893679028439
+  },
+  {
+    "depth": 4,
+    "thr": 0.001,
+    "positions": 142,
+    "leaves_mean": 1060895.9295774647,
+    "leaves_median": 819050.0,
+    "leaves_max": 5229922,
+    "inner_nodes_mean": 1092084.7535211267,
+    "ms_per_move_mean": 100.71078802822844,
+    "ms_per_move_max": 508.6158999984036,
+    "ns_per_leaf": 94.92994102478993
+  },
+  {
+    "depth": 4,
+    "thr": 0.0001,
+    "positions": 142,
+    "leaves_mean": 4463463.366197183,
+    "leaves_median": 2262861.0,
+    "leaves_max": 56475598,
+    "inner_nodes_mean": 4568397.746478873,
+    "ms_per_move_mean": 388.4454176058055,
+    "ms_per_move_max": 3959.645900002215,
+    "ns_per_leaf": 87.02780458502033
+  }
+]

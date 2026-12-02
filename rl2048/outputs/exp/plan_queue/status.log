@@ -1,0 +1,2 @@
+2026-11-27 14:34:53 queue started (pid 1524)
+2026-11-27 15:32:54 queue STOPPED manually before any training (user: stop after the depth-2 evaluation and wrap up). R402/R403 not run.

@@ -1,0 +1,43 @@
+{
+  "checkpoint": null,
+  "baseline": null,
+  "episodes": 100,
+  "environment_seed_start": 2026,
+  "max_steps": 20000,
+  "policy": "greedy afterstate policy (pure RL)",
+  "metric_denominator": "completed natural-terminal episodes only",
+  "training_config": {
+    "algorithm": "ntuple6_afterstate_td",
+    "network": "4x6tuple_sym8",
+    "encoding": "bitboard",
+    "reward": "score",
+    "selftest": false,
+    "games": 100000000,
+    "minutes": 240.0,
+    "alpha": 0.0025,
+    "alpha_schedule": "",
+    "mode": "backward",
+    "tc": true,
+    "init_value": 0.0,
+    "init": "../../rl2048/outputs/exp/R302/weights_final.npy",
+    "init_tc": "../../rl2048/outputs/exp/R302",
+    "seed": 4,
+    "log_every": 20000,
+    "save_at": "2000000,4000000,6000000",
+    "eval_games": 1000,
+    "stages": 2,
+    "stage_exp": 14,
+    "threads": 6,
+    "chunk": 100,
+    "no_save_weights": false,
+    "alpha_schedule_parsed": [
+      [
+        0,
+        0.0025
+      ]
+    ],
+    "weights": "../../rl2048/outputs/exp/R400/weights_g4000000.npy",
+    "search_depth": 0,
+    "search_prob_threshold": 0.0
+  }
+}

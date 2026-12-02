@@ -1,0 +1,20 @@
+{
+  "checkpoint": null,
+  "baseline": null,
+  "episodes": 100,
+  "environment_seed_start": 2026,
+  "max_steps": 20000,
+  "policy": "argmax of masked CNN logits (behaviour-cloned from n-tuple teacher)",
+  "metric_denominator": "completed natural-terminal episodes only",
+  "training_config": {
+    "algorithm": "behaviour_cloning",
+    "network": "cnn_depth32_hidden128",
+    "encoding": "one_hot",
+    "reward": "none (supervised)",
+    "teacher": "C:\\codex_workspace\\univ\\RL\\project\\rl2048\\outputs\\exp\\N304\\weights_final.npy",
+    "teacher_games": 300,
+    "samples": 519352,
+    "teacher_mean_score": 34213.973333333335,
+    "epochs": 15
+  }
+}

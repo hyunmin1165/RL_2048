@@ -1,0 +1,170 @@
+2026-11-28 03:56:13 start ../../rl2048/outputs/exp/plan_eval/R402/sel_final_s0.json
+2026-11-28 03:56:13 start ../../rl2048/outputs/exp/plan_eval/R402/sel_final_s1.json
+2026-11-28 03:56:13 start ../../rl2048/outputs/exp/plan_eval/R402/sel_final_s2.json
+2026-11-28 03:56:13 start ../../rl2048/outputs/exp/plan_eval/R402/sel_final_s4.json
+2026-11-28 03:56:13 start ../../rl2048/outputs/exp/plan_eval/R402/sel_final_s3.json
+2026-11-28 03:56:13 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g1000000_s0.json
+2026-11-28 04:02:14 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g1000000_s0.json rc=0 362s
+2026-11-28 04:02:14 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g1000000_s1.json
+2026-11-28 04:02:21 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_final_s3.json rc=0 368s
+2026-11-28 04:02:21 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g1000000_s2.json
+2026-11-28 04:02:23 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_final_s0.json rc=0 370s
+2026-11-28 04:02:23 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g1000000_s3.json
+2026-11-28 04:02:29 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_final_s2.json rc=0 377s
+2026-11-28 04:02:29 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g1000000_s4.json
+2026-11-28 04:02:31 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_final_s1.json rc=0 378s
+2026-11-28 04:02:31 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g1500000_s0.json
+2026-11-28 04:02:32 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_final_s4.json rc=0 379s
+2026-11-28 04:02:32 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g1500000_s1.json
+2026-11-28 04:08:01 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g1000000_s3.json rc=0 337s
+2026-11-28 04:08:01 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g1500000_s2.json
+2026-11-28 04:08:06 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g1000000_s4.json rc=0 336s
+2026-11-28 04:08:06 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g1500000_s3.json
+2026-11-28 04:08:12 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g1500000_s0.json rc=0 342s
+2026-11-28 04:08:12 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g1500000_s4.json
+2026-11-28 04:08:21 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g1000000_s1.json rc=0 367s
+2026-11-28 04:08:21 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g2000000_s0.json
+2026-11-28 04:08:21 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g1000000_s2.json rc=0 360s
+2026-11-28 04:08:21 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g2000000_s1.json
+2026-11-28 04:08:38 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g1500000_s1.json rc=0 366s
+2026-11-28 04:08:38 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g2000000_s2.json
+2026-11-28 04:14:13 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g1500000_s2.json rc=0 372s
+2026-11-28 04:14:13 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g2000000_s3.json
+2026-11-28 04:14:16 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g1500000_s3.json rc=0 370s
+2026-11-28 04:14:16 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g2000000_s4.json
+2026-11-28 04:14:16 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g2000000_s2.json rc=0 338s
+2026-11-28 04:14:16 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g2500000_s0.json
+2026-11-28 04:14:20 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g1500000_s4.json rc=0 367s
+2026-11-28 04:14:20 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g2500000_s1.json
+2026-11-28 04:14:21 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g2000000_s0.json rc=0 361s
+2026-11-28 04:14:21 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g2500000_s2.json
+2026-11-28 04:14:28 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g2000000_s1.json rc=0 367s
+2026-11-28 04:14:28 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g2500000_s3.json
+2026-11-28 04:19:41 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g2500000_s1.json rc=0 322s
+2026-11-28 04:19:41 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g2500000_s4.json
+2026-11-28 04:19:45 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g2000000_s3.json rc=0 332s
+2026-11-28 04:19:45 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g3000000_s0.json
+2026-11-28 04:20:11 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g2500000_s0.json rc=0 355s
+2026-11-28 04:20:11 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g3000000_s1.json
+2026-11-28 04:20:14 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g2500000_s2.json rc=0 353s
+2026-11-28 04:20:14 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g3000000_s2.json
+2026-11-28 04:20:16 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g2500000_s3.json rc=0 348s
+2026-11-28 04:20:16 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g3000000_s3.json
+2026-11-28 04:20:23 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g2000000_s4.json rc=0 367s
+2026-11-28 04:20:23 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g3000000_s4.json
+2026-11-28 04:25:11 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g2500000_s4.json rc=0 329s
+2026-11-28 04:25:11 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g3500000_s0.json
+2026-11-28 04:25:33 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g3000000_s0.json rc=0 348s
+2026-11-28 04:25:33 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g3500000_s1.json
+2026-11-28 04:25:36 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g3000000_s2.json rc=0 322s
+2026-11-28 04:25:36 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g3500000_s2.json
+2026-11-28 04:25:38 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g3000000_s3.json rc=0 322s
+2026-11-28 04:25:38 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g3500000_s3.json
+2026-11-28 04:26:02 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g3000000_s1.json rc=0 351s
+2026-11-28 04:26:02 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g3500000_s4.json
+2026-11-28 04:26:13 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g3000000_s4.json rc=0 350s
+2026-11-28 04:26:13 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g4000000_s0.json
+2026-11-28 04:30:59 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g3500000_s2.json rc=0 323s
+2026-11-28 04:30:59 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g4000000_s1.json
+2026-11-28 04:31:16 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g3500000_s0.json rc=0 365s
+2026-11-28 04:31:16 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g4000000_s2.json
+2026-11-28 04:31:31 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g3500000_s3.json rc=0 353s
+2026-11-28 04:31:31 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g4000000_s3.json
+2026-11-28 04:31:36 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g3500000_s1.json rc=0 363s
+2026-11-28 04:31:36 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g4000000_s4.json
+2026-11-28 04:31:43 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g4000000_s0.json rc=0 330s
+2026-11-28 04:31:43 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g4500000_s0.json
+2026-11-28 04:31:50 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g3500000_s4.json rc=0 348s
+2026-11-28 04:31:50 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g4500000_s1.json
+2026-11-28 04:36:56 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g4000000_s1.json rc=0 356s
+2026-11-28 04:36:56 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g4500000_s2.json
+2026-11-28 04:37:11 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g4000000_s2.json rc=0 354s
+2026-11-28 04:37:11 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g4500000_s3.json
+2026-11-28 04:37:19 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g4500000_s1.json rc=0 329s
+2026-11-28 04:37:19 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g4500000_s4.json
+2026-11-28 04:37:23 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g4000000_s3.json rc=0 352s
+2026-11-28 04:37:23 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g500000_s0.json
+2026-11-28 04:37:27 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g4000000_s4.json rc=0 350s
+2026-11-28 04:37:27 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g500000_s1.json
+2026-11-28 04:37:42 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g4500000_s0.json rc=0 359s
+2026-11-28 04:37:42 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g500000_s2.json
+2026-11-28 04:42:26 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g4500000_s2.json rc=0 331s
+2026-11-28 04:42:26 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g500000_s3.json
+2026-11-28 04:43:10 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g4500000_s3.json rc=0 360s
+2026-11-28 04:43:10 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g500000_s4.json
+2026-11-28 04:43:23 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g500000_s2.json rc=0 341s
+2026-11-28 04:43:23 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g5000000_s0.json
+2026-11-28 04:43:24 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g4500000_s4.json rc=0 365s
+2026-11-28 04:43:24 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g5000000_s1.json
+2026-11-28 04:43:32 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g500000_s1.json rc=0 365s
+2026-11-28 04:43:32 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g5000000_s2.json
+2026-11-28 04:43:33 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g500000_s0.json rc=0 370s
+2026-11-28 04:43:33 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g5000000_s3.json
+2026-11-28 04:48:33 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g500000_s3.json rc=0 367s
+2026-11-28 04:48:33 start ../../rl2048/outputs/exp/plan_eval/R402/sel_g5000000_s4.json
+2026-11-28 04:49:07 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g5000000_s2.json rc=0 335s
+2026-11-28 04:49:07 start ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g2000000_s0.json
+2026-11-28 04:49:08 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g5000000_s3.json rc=0 335s
+2026-11-28 04:49:08 start ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g2000000_s1.json
+2026-11-28 04:49:19 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g500000_s4.json rc=0 369s
+2026-11-28 04:49:19 start ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g2000000_s2.json
+2026-11-28 04:49:22 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g5000000_s0.json rc=0 359s
+2026-11-28 04:49:22 start ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g2000000_s3.json
+2026-11-28 04:49:26 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g5000000_s1.json rc=0 363s
+2026-11-28 04:49:26 start ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g2000000_s4.json
+2026-11-28 04:52:01 end   ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g2000000_s0.json rc=0 175s
+2026-11-28 04:52:01 start ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g3000000_s0.json
+2026-11-28 04:52:07 end   ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g2000000_s1.json rc=0 179s
+2026-11-28 04:52:07 start ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g3000000_s1.json
+2026-11-28 04:52:15 end   ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g2000000_s2.json rc=0 175s
+2026-11-28 04:52:15 start ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g3000000_s2.json
+2026-11-28 04:52:20 end   ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g2000000_s3.json rc=0 178s
+2026-11-28 04:52:20 start ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g3000000_s3.json
+2026-11-28 04:52:21 end   ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g2000000_s4.json rc=0 175s
+2026-11-28 04:52:21 start ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g3000000_s4.json
+2026-11-28 04:54:36 end   ../../rl2048/outputs/exp/plan_eval/R402/sel_g5000000_s4.json rc=0 362s
+2026-11-28 04:54:36 start ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g4000000_s0.json
+2026-11-28 04:54:57 end   ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g3000000_s0.json rc=0 175s
+2026-11-28 04:54:57 start ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g4000000_s1.json
+2026-11-28 04:54:59 end   ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g3000000_s1.json rc=0 172s
+2026-11-28 04:54:59 start ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g4000000_s2.json
+2026-11-28 04:55:05 end   ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g3000000_s2.json rc=0 170s
+2026-11-28 04:55:05 start ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g4000000_s3.json
+2026-11-28 04:55:14 end   ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g3000000_s3.json rc=0 173s
+2026-11-28 04:55:14 start ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g4000000_s4.json
+2026-11-28 04:55:15 end   ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g3000000_s4.json rc=0 173s
+2026-11-28 04:55:15 start ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g5000000_s0.json
+2026-11-28 04:57:30 end   ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g4000000_s0.json rc=0 174s
+2026-11-28 04:57:30 start ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g5000000_s1.json
+2026-11-28 04:57:46 end   ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g4000000_s2.json rc=0 167s
+2026-11-28 04:57:46 start ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g5000000_s2.json
+2026-11-28 04:57:47 end   ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g4000000_s1.json rc=0 171s
+2026-11-28 04:57:47 start ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g5000000_s3.json
+2026-11-28 04:57:53 end   ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g4000000_s3.json rc=0 168s
+2026-11-28 04:57:53 start ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g5000000_s4.json
+2026-11-28 04:58:02 end   ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g4000000_s4.json rc=0 169s
+2026-11-28 04:58:02 start ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g6000000_s0.json
+2026-11-28 04:58:16 end   ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g5000000_s0.json rc=0 182s
+2026-11-28 04:58:16 start ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g6000000_s1.json
+2026-11-28 05:00:26 end   ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g5000000_s1.json rc=0 176s
+2026-11-28 05:00:26 start ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g6000000_s2.json
+2026-11-28 05:00:39 end   ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g5000000_s3.json rc=0 172s
+2026-11-28 05:00:39 start ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g6000000_s3.json
+2026-11-28 05:00:42 end   ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g5000000_s2.json rc=0 175s
+2026-11-28 05:00:42 start ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g6000000_s4.json
+2026-11-28 05:00:49 end   ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g5000000_s4.json rc=0 176s
+2026-11-28 05:00:49 start ../../rl2048/outputs/exp/plan_eval/R402/ctrl_final_s0.json
+2026-11-28 05:01:10 end   ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g6000000_s0.json rc=0 187s
+2026-11-28 05:01:10 start ../../rl2048/outputs/exp/plan_eval/R402/ctrl_final_s1.json
+2026-11-28 05:01:23 end   ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g6000000_s1.json rc=0 187s
+2026-11-28 05:01:23 start ../../rl2048/outputs/exp/plan_eval/R402/ctrl_final_s2.json
+2026-11-28 05:03:22 end   ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g6000000_s2.json rc=0 177s
+2026-11-28 05:03:22 start ../../rl2048/outputs/exp/plan_eval/R402/ctrl_final_s3.json
+2026-11-28 05:03:38 end   ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g6000000_s3.json rc=0 178s
+2026-11-28 05:03:38 start ../../rl2048/outputs/exp/plan_eval/R402/ctrl_final_s4.json
+2026-11-28 05:03:42 end   ../../rl2048/outputs/exp/plan_eval/R402/ctrl_g6000000_s4.json rc=0 180s
+2026-11-28 05:03:51 end   ../../rl2048/outputs/exp/plan_eval/R402/ctrl_final_s0.json rc=0 181s
+2026-11-28 05:04:03 end   ../../rl2048/outputs/exp/plan_eval/R402/ctrl_final_s1.json rc=0 174s
+2026-11-28 05:04:16 end   ../../rl2048/outputs/exp/plan_eval/R402/ctrl_final_s2.json rc=0 173s
+2026-11-28 05:06:09 end   ../../rl2048/outputs/exp/plan_eval/R402/ctrl_final_s3.json rc=0 166s
+2026-11-28 05:06:23 end   ../../rl2048/outputs/exp/plan_eval/R402/ctrl_final_s4.json rc=0 165s

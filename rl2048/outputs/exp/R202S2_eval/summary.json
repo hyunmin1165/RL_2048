@@ -1,0 +1,16 @@
+{
+  "model": "nt6_R202S2",
+  "episodes_requested": 100,
+  "episodes_completed": 99,
+  "episodes_truncated": 1,
+  "evaluation_complete": false,
+  "mean_score": 248325.898989899,
+  "score_std": 82240.77795300956,
+  "std_ddof": 1,
+  "reached_512": 99,
+  "rate_512": 1.0,
+  "reached_1024": 99,
+  "rate_1024": 1.0,
+  "reached_2048": 99,
+  "rate_2048": 1.0
+}

@@ -1,0 +1,22 @@
+{
+  "checkpoint": null,
+  "baseline": null,
+  "episodes": 100,
+  "environment_seed_start": 2026,
+  "max_steps": 20000,
+  "policy": "argmax of masked CNN logits (behaviour-cloned from n-tuple teacher)",
+  "metric_denominator": "completed natural-terminal episodes only",
+  "training_config": {
+    "algorithm": "behaviour_cloning",
+    "network": "cnn_depth128_hidden512",
+    "encoding": "one_hot",
+    "reward": "none (supervised)",
+    "teacher": "mc_rollout_planner K=30 L=40 (no learning)",
+    "teacher_games": 223,
+    "data_minutes": 10.0,
+    "data_workers": 6,
+    "samples": 283159,
+    "teacher_mean_score": 23794.27802690583,
+    "epochs": 5
+  }
+}

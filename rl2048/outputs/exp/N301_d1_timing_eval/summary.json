@@ -1,0 +1,16 @@
+{
+  "model": "ntuple_search_d1_N301_d1_timing",
+  "episodes_requested": 2,
+  "episodes_completed": 2,
+  "episodes_truncated": 0,
+  "evaluation_complete": true,
+  "mean_score": 60372.0,
+  "score_std": 192.33304448274092,
+  "std_ddof": 1,
+  "reached_512": 2,
+  "rate_512": 1.0,
+  "reached_1024": 2,
+  "rate_1024": 1.0,
+  "reached_2048": 2,
+  "rate_2048": 1.0
+}

@@ -1,0 +1,16 @@
+{
+  "model": "deepas_V810",
+  "episodes_requested": 100,
+  "episodes_completed": 100,
+  "episodes_truncated": 0,
+  "evaluation_complete": true,
+  "mean_score": 11026.88,
+  "score_std": 5928.20556303303,
+  "std_ddof": 1,
+  "reached_512": 88,
+  "rate_512": 0.88,
+  "reached_1024": 48,
+  "rate_1024": 0.48,
+  "reached_2048": 8,
+  "rate_2048": 0.08
+}

@@ -1,0 +1,80 @@
+2026-11-28 05:06:24 start C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R402_g1500000_s0.json
+2026-11-28 05:06:24 start C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R401g2M_s0.json
+2026-11-28 05:06:24 start C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R402_g1500000_s1.json
+2026-11-28 05:06:24 start C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R401g2M_s1.json
+2026-11-28 05:06:24 start C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R402_g1500000_s2.json
+2026-11-28 05:06:24 start C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R401g2M_s2.json
+2026-11-28 05:09:22 end   C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R401g2M_s1.json rc=0 178s
+2026-11-28 05:09:22 start C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R402_g1500000_s3.json
+2026-11-28 05:09:23 end   C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R401g2M_s2.json rc=0 179s
+2026-11-28 05:09:23 start C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R401g2M_s3.json
+2026-11-28 05:09:24 end   C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R401g2M_s0.json rc=0 181s
+2026-11-28 05:09:24 start C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R402_g1500000_s4.json
+2026-11-28 05:12:28 end   C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R401g2M_s3.json rc=0 186s
+2026-11-28 05:12:28 start C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R401g2M_s4.json
+2026-11-28 05:12:31 end   C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R402_g1500000_s1.json rc=0 367s
+2026-11-28 05:12:31 start C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R402_g1500000_s5.json
+2026-11-28 05:12:38 end   C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R402_g1500000_s0.json rc=0 375s
+2026-11-28 05:12:38 start C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R401g2M_s5.json
+2026-11-28 05:12:38 end   C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R402_g1500000_s2.json rc=0 375s
+2026-11-28 05:12:38 start C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R402_g1500000_s6.json
+2026-11-28 05:15:01 end   C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R402_g1500000_s3.json rc=0 339s
+2026-11-28 05:15:01 start C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R401g2M_s6.json
+2026-11-28 05:15:27 end   C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R401g2M_s4.json rc=0 178s
+2026-11-28 05:15:27 start C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R402_g1500000_s7.json
+2026-11-28 05:15:31 end   C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R402_g1500000_s4.json rc=0 367s
+2026-11-28 05:15:31 start C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R401g2M_s7.json
+2026-11-28 05:15:40 end   C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R401g2M_s5.json rc=0 182s
+2026-11-28 05:15:40 start C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R402_g1500000_s8.json
+2026-11-28 05:17:57 end   C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R401g2M_s6.json rc=0 176s
+2026-11-28 05:17:57 start C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R401g2M_s8.json
+2026-11-28 05:18:31 end   C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R401g2M_s7.json rc=0 180s
+2026-11-28 05:18:31 start C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R402_g1500000_s9.json
+2026-11-28 05:18:44 end   C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R402_g1500000_s5.json rc=0 373s
+2026-11-28 05:18:44 start C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R401g2M_s9.json
+2026-11-28 05:18:53 end   C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R402_g1500000_s6.json rc=0 375s
+2026-11-28 05:18:53 start C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R402_g1500000_s10.json
+2026-11-28 05:20:57 end   C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R401g2M_s8.json rc=0 180s
+2026-11-28 05:20:57 start C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R401g2M_s10.json
+2026-11-28 05:21:35 end   C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R402_g1500000_s7.json rc=0 369s
+2026-11-28 05:21:35 start C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R402_g1500000_s11.json
+2026-11-28 05:21:44 end   C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R401g2M_s9.json rc=0 181s
+2026-11-28 05:21:44 start C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R401g2M_s11.json
+2026-11-28 05:21:56 end   C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R402_g1500000_s8.json rc=0 376s
+2026-11-28 05:21:56 start C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R402_g1500000_s12.json
+2026-11-28 05:23:54 end   C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R401g2M_s10.json rc=0 178s
+2026-11-28 05:23:54 start C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R401g2M_s12.json
+2026-11-28 05:24:45 end   C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R401g2M_s11.json rc=0 181s
+2026-11-28 05:24:45 start C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R402_g1500000_s13.json
+2026-11-28 05:24:53 end   C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R402_g1500000_s9.json rc=0 382s
+2026-11-28 05:24:53 start C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R401g2M_s13.json
+2026-11-28 05:25:05 end   C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R402_g1500000_s10.json rc=0 372s
+2026-11-28 05:25:05 start C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R402_g1500000_s14.json
+2026-11-28 05:26:57 end   C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R401g2M_s12.json rc=0 182s
+2026-11-28 05:26:57 start C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R401g2M_s14.json
+2026-11-28 05:27:49 end   C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R402_g1500000_s11.json rc=0 373s
+2026-11-28 05:27:49 start C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R402_g1500000_s15.json
+2026-11-28 05:27:53 end   C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R401g2M_s13.json rc=0 180s
+2026-11-28 05:27:53 start C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R401g2M_s15.json
+2026-11-28 05:28:18 end   C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R402_g1500000_s12.json rc=0 383s
+2026-11-28 05:28:18 start C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R402_g1500000_s16.json
+2026-11-28 05:29:54 end   C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R401g2M_s14.json rc=0 178s
+2026-11-28 05:29:54 start C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R401g2M_s16.json
+2026-11-28 05:30:51 end   C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R401g2M_s15.json rc=0 178s
+2026-11-28 05:30:51 start C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R402_g1500000_s17.json
+2026-11-28 05:31:03 end   C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R402_g1500000_s13.json rc=0 378s
+2026-11-28 05:31:03 start C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R401g2M_s17.json
+2026-11-28 05:31:15 end   C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R402_g1500000_s14.json rc=0 370s
+2026-11-28 05:31:15 start C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R402_g1500000_s18.json
+2026-11-28 05:33:02 end   C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R401g2M_s16.json rc=0 187s
+2026-11-28 05:33:02 start C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R401g2M_s18.json
+2026-11-28 05:33:58 end   C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R402_g1500000_s15.json rc=0 369s
+2026-11-28 05:33:58 start C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R402_g1500000_s19.json
+2026-11-28 05:34:00 end   C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R401g2M_s17.json rc=0 178s
+2026-11-28 05:34:00 start C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R401g2M_s19.json
+2026-11-28 05:34:26 end   C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R402_g1500000_s16.json rc=0 367s
+2026-11-28 05:35:55 end   C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R401g2M_s18.json rc=0 174s
+2026-11-28 05:36:49 end   C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R402_g1500000_s17.json rc=0 358s
+2026-11-28 05:36:54 end   C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R401g2M_s19.json rc=0 174s
+2026-11-28 05:37:08 end   C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R402_g1500000_s18.json rc=0 353s
+2026-11-28 05:39:03 end   C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\plan_eval\R402\confirm_R402_g1500000_s19.json rc=0 305s

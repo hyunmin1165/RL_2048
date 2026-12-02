@@ -1,0 +1,12 @@
+{
+  "algorithm": "ntuple6_afterstate_td",
+  "network": "4x6tuple+aux7(4line x2, 2x2 x3, 3line x2)_sym8",
+  "environment_steps": 4229718488,
+  "completed_episodes": 516800,
+  "truncated_episodes": 0,
+  "seconds": 1801.4785644000003,
+  "steps_per_second": 2347914.969173529,
+  "threads": 6,
+  "restart_games": 0,
+  "train_log_note": ""
+}

@@ -1,0 +1,9 @@
+{
+  "algorithm": "ntuple_td_afterstate",
+  "network": "ntuple_17x4",
+  "environment_steps": 25398096,
+  "completed_episodes": 20000,
+  "truncated_episodes": 0,
+  "seconds": 633.7886740000031,
+  "steps_per_second": 40073.445679781704
+}

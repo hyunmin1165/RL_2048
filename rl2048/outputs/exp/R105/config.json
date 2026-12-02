@@ -1,0 +1,25 @@
+{
+  "algorithm": "ntuple6_afterstate_td",
+  "network": "4x6tuple_sym8",
+  "encoding": "bitboard",
+  "reward": "score",
+  "selftest": false,
+  "games": 100000,
+  "minutes": 90.0,
+  "alpha": 0.005,
+  "alpha_schedule": "",
+  "mode": "online",
+  "tc": false,
+  "init_value": 100000.0,
+  "init": "",
+  "seed": 1,
+  "log_every": 2000,
+  "save_at": "50000",
+  "eval_games": 1000,
+  "alpha_schedule_parsed": [
+    [
+      0,
+      0.005
+    ]
+  ]
+}

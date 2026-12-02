@@ -1,0 +1,9 @@
+{
+  "algorithm": "ppo",
+  "network": "mlp_onehot256_h256_shared",
+  "environment_steps": 12140544,
+  "completed_episodes": 30398,
+  "truncated_episodes": 0,
+  "seconds": 900.1441789999953,
+  "steps_per_second": 13487.332677624372
+}

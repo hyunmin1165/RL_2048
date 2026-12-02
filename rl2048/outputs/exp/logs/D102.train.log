@@ -1,0 +1,19 @@
+Episode 10 | step 941/20000 | score 1032 | max tile 128
+Episode 20 | step 2281/20000 | score 1340 | max tile 128
+Episode 30 | step 3221/20000 | score 768 | max tile 64
+Episode 40 | step 4803/20000 | score 1408 | max tile 128
+Saved checkpoint at step 5000
+Episode 50 | step 6211/20000 | score 1700 | max tile 128
+Episode 60 | step 7611/20000 | score 476 | max tile 32
+Episode 70 | step 8851/20000 | score 1152 | max tile 128
+Saved checkpoint at step 10000
+Episode 80 | step 10208/20000 | score 1364 | max tile 128
+Episode 90 | step 11469/20000 | score 1368 | max tile 128
+Episode 100 | step 13144/20000 | score 940 | max tile 64
+Episode 110 | step 14574/20000 | score 1024 | max tile 64
+Saved checkpoint at step 15000
+Episode 120 | step 16358/20000 | score 2800 | max tile 256
+Episode 130 | step 17991/20000 | score 3556 | max tile 256
+Episode 140 | step 19603/20000 | score 1356 | max tile 128
+Episode 143 | step 20000/20000 | score 552 | max tile 64
+Finished in 54.6s. Model: outputs\exp\D102\final.pt

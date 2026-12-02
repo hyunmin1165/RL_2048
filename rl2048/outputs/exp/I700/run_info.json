@@ -1,0 +1,8 @@
+{
+  "algorithm": "behaviour_cloning",
+  "network": "cnn_depth32_hidden128",
+  "environment_steps": 519352,
+  "completed_episodes": 300,
+  "truncated_episodes": 0,
+  "seconds": 110.64776110000093
+}

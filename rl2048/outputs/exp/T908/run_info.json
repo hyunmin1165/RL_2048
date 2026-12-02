@@ -1,0 +1,10 @@
+{
+  "algorithm": "ntuple6_afterstate_td",
+  "network": "4x6tuple_sym8",
+  "environment_steps": 302583015,
+  "completed_episodes": 40000,
+  "truncated_episodes": 0,
+  "seconds": 91.02764269999898,
+  "steps_per_second": 3324078.3351627253,
+  "threads": 6
+}

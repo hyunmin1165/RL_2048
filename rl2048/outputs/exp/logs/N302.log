@@ -1,0 +1,22 @@
+[N302] games 1000 steps 332450 t=9s mean(last 1000)=4370 1024=2% 2048=0% max=1024
+[N302] games 2000 steps 850355 t=24s mean(last 1000)=7506 1024=14% 2048=0% max=2048
+[N302] games 3000 steps 1424068 t=43s mean(last 1000)=8558 1024=21% 2048=0% max=1024
+[N302] games 4000 steps 2029292 t=64s mean(last 1000)=9184 1024=27% 2048=0% max=2048
+[N302] games 5000 steps 2659225 t=86s mean(last 1000)=9687 1024=32% 2048=1% max=2048
+[N302] games 6000 steps 3309679 t=109s mean(last 1000)=10119 1024=37% 2048=1% max=2048
+[N302] games 7000 steps 3966897 t=130s mean(last 1000)=10240 1024=37% 2048=1% max=2048
+[N302] games 8000 steps 4638607 t=148s mean(last 1000)=10526 1024=41% 2048=1% max=2048
+[N302] games 9000 steps 5324015 t=165s mean(last 1000)=10821 1024=43% 2048=2% max=2048
+[N302] games 10000 steps 6006746 t=185s mean(last 1000)=10771 1024=43% 2048=1% max=2048
+[N302] games 11000 steps 6714883 t=207s mean(last 1000)=11270 1024=48% 2048=2% max=2048
+[N302] games 12000 steps 7426898 t=229s mean(last 1000)=11376 1024=49% 2048=2% max=2048
+[N302] games 13000 steps 8151212 t=251s mean(last 1000)=11604 1024=51% 2048=2% max=2048
+[N302] games 14000 steps 8877818 t=273s mean(last 1000)=11661 1024=51% 2048=3% max=2048
+[N302] games 15000 steps 9623863 t=296s mean(last 1000)=12025 1024=52% 2048=3% max=2048
+[N302] games 16000 steps 10373355 t=317s mean(last 1000)=12095 1024=53% 2048=3% max=2048
+[N302] games 17000 steps 11150710 t=338s mean(last 1000)=12676 1024=56% 2048=5% max=2048
+[N302] games 18000 steps 11931154 t=361s mean(last 1000)=12752 1024=55% 2048=6% max=2048
+[N302] games 19000 steps 12735467 t=384s mean(last 1000)=13181 1024=60% 2048=5% max=2048
+[N302] games 20000 steps 13551336 t=409s mean(last 1000)=13433 1024=62% 2048=6% max=2048
+[N302] done: 20000 games, 13551336 steps, 409s (33172 steps/s)
+ntuple_N302: mean=13772.1 std=6869.8 512=98% 1024=63% 2048=6% best_tile=4096 -> C:\codex_workspace\univ\RL\project\rl2048\outputs\exp\N302_eval

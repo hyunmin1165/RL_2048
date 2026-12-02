@@ -1,0 +1,10 @@
+{
+  "algorithm": "deep_afterstate_td0",
+  "network": "mlp_onehot256_h256x2",
+  "environment_steps": 7037216,
+  "completed_episodes": 15145,
+  "truncated_episodes": 0,
+  "seconds": 900.0018834000002,
+  "steps_per_second": 7819.112526092741,
+  "updates": 219756
+}
